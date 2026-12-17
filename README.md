@@ -10,7 +10,7 @@ React + Vite + Three.js. Features: transaction CRUD, income/expense filters, sea
 5. Run `npm run build` to check the production build.
 
 ## Data note
-This version stores data in browser localStorage on this device only. It does not yet have cloud sync, accounts or a bank connection. Do not enter sensitive financial information into a public demo.
+This version stores data in browser localStorage on this device only. It does not yet have cloud sync, accounts, or a bank connection. Do not enter sensitive financial information into a public demo.
 SpendSmart — Money with Meaning
 
 Tracking expenses shouldn't feel like doing taxes. Most finance apps are cluttered with endless spreadsheets, confusing charts, and unnecessary friction that make you want to close the tab after five minutes.
@@ -59,5 +59,4 @@ SpendSmart is an evolving project. Some ideas on the roadmap include:
 
 Contributing & Feedback
 
-Have an idea to make SpendSmart better, or spotted a bug? Feel free to open an issue or submit a pull request. Feedback is always welcome!
-Built with intention by Priyanshu.
+Have an idea to improve SpendSmart, or spot a bug? Open an issue or submit a pull request. Feedback is always welcome!
