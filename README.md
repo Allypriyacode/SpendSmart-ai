@@ -48,7 +48,7 @@ Use code with caution.
 4. Start the development server bash
 npm run dev
 Use code with caution.
-Open the local URL shown in your terminal (usually http://localhost:5173) to view the app in your browser.
+Open the local URL shown in your terminal (usually http://localhost:5173/) to view the app in your browser.
 
 What's Next?
 
